@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.8](https://github.com/OneLiteFeatherNET/manis-bom/compare/0.3.7...0.3.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:aonyx-bom to v0.8.10 ([#138](https://github.com/OneLiteFeatherNET/manis-bom/issues/138)) ([ef16f4b](https://github.com/OneLiteFeatherNET/manis-bom/commit/ef16f4bd9eb66e1bc021513fddce7c2bfe893b62))
+
 ## [0.3.7](https://github.com/OneLiteFeatherNET/manis-bom/compare/0.3.6...0.3.7) (2026-11-24)
 
 
