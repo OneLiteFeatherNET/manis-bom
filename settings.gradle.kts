@@ -23,7 +23,7 @@ dependencyResolutionManagement {
     versionCatalogs {
         create("libs") {
             version("aonyx", "0.8.10")
-            version("hibernate.bom", "7.4.17.Final")
+            version("hibernate.bom", "7.4.18.Final")
             version("cloudnet.bom", "4.0.0-RC16")
 
             version("common.io", "2.22.0")
