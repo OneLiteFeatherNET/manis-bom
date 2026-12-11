@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.0](https://github.com/OneLiteFeatherNET/manis-bom/compare/0.3.8...0.4.0) (2026-12-11)
+
+
+### Features
+
+* **deps:** update dependency net.onelitefeather:aonyx-bom to v0.9.0 ([#144](https://github.com/OneLiteFeatherNET/manis-bom/issues/144)) ([dbe3bc9](https://github.com/OneLiteFeatherNET/manis-bom/commit/dbe3bc96358e426af5824f58a4b6ac526161445a))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:aonyx-bom to v0.9.1 ([#151](https://github.com/OneLiteFeatherNET/manis-bom/issues/151)) ([48c1db2](https://github.com/OneLiteFeatherNET/manis-bom/commit/48c1db280464f0169185524875959f505cf241ff))
+* **deps:** update dependency org.hibernate.orm:hibernate-platform to v7.4.18.final ([#140](https://github.com/OneLiteFeatherNET/manis-bom/issues/140)) ([ad37292](https://github.com/OneLiteFeatherNET/manis-bom/commit/ad37292a0929f741752798c2efcd5056100bc92c))
+* **deps:** update jaxb to v4.0.10 ([#146](https://github.com/OneLiteFeatherNET/manis-bom/issues/146)) ([5d9aea3](https://github.com/OneLiteFeatherNET/manis-bom/commit/5d9aea31ac40ade9c0f61538bfc1126a13d4a21b))
+
 ## [0.3.8](https://github.com/OneLiteFeatherNET/manis-bom/compare/0.3.7...0.3.8) (2026-12-07)
 
 
