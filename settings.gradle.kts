@@ -35,7 +35,7 @@ dependencyResolutionManagement {
             version("google.autovalue", "1.1.1")
             version("rabbitmq", "5.38.0")
             version("h2", "2.5.252")
-            version("jaxb", "4.0.9")
+            version("jaxb", "4.0.10")
             version("cyclonedx", "3.6.1")
 
             library("aonyx.bom", "net.onelitefeather", "aonyx-bom").versionRef("aonyx")
