@@ -20,6 +20,17 @@
         "eu.cloudnetservice.cloudnet:bom"
       ],
       "allowedVersions": "<=4.0.0-RC16"
+    },
+    {
+      "description": "Minor updates of the aonyx BOM are features and trigger a minor release",
+      "matchPackageNames": [
+        "net.onelitefeather:aonyx-bom"
+      ],
+      "matchUpdateTypes": [
+        "minor"
+      ],
+      "semanticCommitType": "feat",
+      "groupName": null
     }
   ],
   "vulnerabilityAlerts": {
