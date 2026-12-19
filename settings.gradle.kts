@@ -33,7 +33,7 @@ dependencyResolutionManagement {
             version("commons.geometry", "1.0")
             version("postgresql", "42.7.15")
             version("google.autovalue", "1.1.1")
-            version("rabbitmq", "5.38.0")
+            version("rabbitmq", "5.39.0")
             version("h2", "2.5.252")
             version("jaxb", "4.0.10")
             version("cyclonedx", "3.6.1")
