@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "net.onelitefeather"
-version = "0.3.8"  // x-release-please-version
+version = "0.4.0"  // x-release-please-version
 
 javaPlatform {
     allowDependencies()
